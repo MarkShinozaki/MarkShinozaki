@@ -67,48 +67,12 @@ Currently building **[Caruki](https://waitlist.caruki.com)** — search, agents,
       <p>AI model router — a field guide to where models fit</p>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://cougarjobs.com">
-        <img src="assets/tiles/cougarjobs.svg" alt="Cougar Jobs — WSU job-seeking service" width="100%" />
-      </a>
-      <br/>
-      <h3><a href="https://cougarjobs.com">Cougar Jobs</a></h3>
-      <p>WSU job-seeking service</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
       <a href="https://dashboard.cashmerefoodbank.org">
         <img src="assets/projects/cashmere.jpg" alt="Cashmere Food Bank inventory dashboard" width="100%" />
       </a>
       <br/>
       <h3><a href="https://dashboard.cashmerefoodbank.org">Cashmere Food Bank</a></h3>
       <p>Inventory dashboard used by staff and volunteers<br/><em>WSU capstone, project lead</em></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://dately.ai">
-        <img src="assets/tiles/dately.svg" alt="dately.ai — Date and event planning" width="100%" />
-      </a>
-      <br/>
-      <h3><a href="https://dately.ai">dately.ai</a></h3>
-      <p>Date and event planning<br/>500+ venues, 1,000+ generated plans</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://lingo.coffee">
-        <img src="assets/tiles/lingo.svg" alt="Lingo.coffee — Conversational TTS/STT translation" width="100%" />
-      </a>
-      <br/>
-      <h3><a href="https://lingo.coffee">Lingo.coffee</a></h3>
-      <p>Conversational TTS/STT translation</p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://pardypups.com">
-        <img src="assets/projects/pardypups.jpg" alt="PardyPups.com — Pet care on the North Shore" width="100%" />
-      </a>
-      <br/>
-      <h3><a href="https://pardypups.com">PardyPups.com</a></h3>
-      <p>Pet care on the North Shore</p>
     </td>
   </tr>
 </table>
