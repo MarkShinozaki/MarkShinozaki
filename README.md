@@ -17,9 +17,6 @@
   <a href="https://x.com/marksoze">
     <img src="https://img.shields.io/badge/X-@marksoze-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
-  <a href="mailto:mark-strong@live.com">
-    <img src="https://img.shields.io/badge/Email-mark--strong@live.com-24292F?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
-  </a>
 </p>
 
 ---
